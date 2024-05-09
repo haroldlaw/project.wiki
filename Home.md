@@ -1,1 +1,1 @@
-Welcome to the project wiki!
+I am designing a gift shop app. In my home page, you will be able to see the products sold in the shop. When you click on the product, you will be redirected to the details page which shows the details of each product. You will also be able to see the number of items in the cart in the home page.
