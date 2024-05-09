@@ -1,0 +1,1 @@
+In my details page, there will be description about each item. You will be able to know more about each product and see the price of each item.
