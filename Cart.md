@@ -1,0 +1,1 @@
+In my cart page, you will be able to see the number of items you added to cart. You can see which items are in the cart and the quantity of each item. You are able to modify the number of items in the cart. The total price will be shown which includes the delivery fee.
